@@ -1,0 +1,19 @@
+import random
+
+colors = ["red", "blue", "green", "yellow", "purple"]
+shapes = ["circle", "square", "triangle", "rectangle", "diamond"]
+numbers = [1, 2, 3, 4, 5]
+
+print(random.choice(colors))
+print(random.choice(shapes))
+print(random.choice(numbers))
+
+for i in range(5):
+    print(random.randint(1, 10))
+
+for color in colors:
+    for shape in shapes:
+        print(color, shape)
+
+random.shuffle(numbers)
+print(numbers)
